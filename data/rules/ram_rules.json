@@ -1,0 +1,121 @@
+﻿[
+    {
+        "id":  "R_RAM_001",
+        "group":  "ram",
+        "priority":  3,
+        "name":  "Recommend 16GB DDR4 for office",
+        "conditions":  [
+                           "need_16gb_ram"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_16gb_ddr4"
+                        ],
+        "cf":  0.86,
+        "explanation":  "16GB RAM du cho van phong, hoc tap va da nhiem co ban."
+    },
+    {
+        "id":  "R_RAM_002",
+        "group":  "ram",
+        "priority":  5,
+        "name":  "Recommend 16GB DDR4 for coding/gaming Full HD",
+        "conditions":  [
+                           "need_16gb_ram",
+                           "need_mid_cpu"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_16gb_ddr4"
+                        ],
+        "cf":  0.88,
+        "explanation":  "16GB RAM phu hop lap trinh pho thong va gaming Full HD."
+    },
+    {
+        "id":  "R_RAM_003",
+        "group":  "ram",
+        "priority":  8,
+        "name":  "Recommend 32GB DDR4 for render/2K",
+        "conditions":  [
+                           "need_32gb_ram",
+                           "budget_upper_mid"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_32gb_ddr4"
+                        ],
+        "cf":  0.9,
+        "explanation":  "32GB DDR4 phu hop render, 2K gaming va ngan sach 15-25 trieu."
+    },
+    {
+        "id":  "R_RAM_004",
+        "group":  "ram",
+        "priority":  10,
+        "name":  "Recommend 32GB DDR5 for AI/high budget",
+        "conditions":  [
+                           "need_32gb_ram",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_32gb_ddr5"
+                        ],
+        "cf":  0.92,
+        "explanation":  "32GB DDR5 phu hop AI, nen tang moi va nang cap lau dai."
+    },
+    {
+        "id":  "R_RAM_005",
+        "group":  "ram",
+        "priority":  8,
+        "name":  "Upgrade prefers DDR5",
+        "conditions":  [
+                           "need_upgrade_path",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_32gb_ddr5"
+                        ],
+        "cf":  0.82,
+        "explanation":  "Nang cap lau dai nen uu tien DDR5 khi ngan sach cho phep."
+    },
+    {
+        "id":  "R_RAM_006",
+        "group":  "ram",
+        "priority":  2,
+        "name":  "8GB only for very low office budget",
+        "conditions":  [
+                           "need_office_pc",
+                           "budget_low"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_8gb_ddr4"
+                        ],
+        "cf":  0.55,
+        "explanation":  "8GB RAM chi nen la phuong an tiet kiem nhat cho van phong rat co ban."
+    },
+    {
+        "id":  "R_RAM_007",
+        "group":  "ram",
+        "priority":  10,
+        "name":  "Recommend 64GB DDR5 for heavy AI/render",
+        "conditions":  [
+                           "need_ai_pc",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_64gb_ddr5"
+                        ],
+        "cf":  0.82,
+        "explanation":  "AI local va workload nang co the can 64GB RAM de tranh thieu bo nho."
+    },
+    {
+        "id":  "R_RAM_008",
+        "group":  "ram",
+        "priority":  9,
+        "name":  "Recommend 64GB DDR5 for heavy render",
+        "conditions":  [
+                           "need_render_pc",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_ram_64gb_ddr5"
+                        ],
+        "cf":  0.78,
+        "explanation":  "Render nang va project lon co loi khi dung 64GB RAM."
+    }
+]

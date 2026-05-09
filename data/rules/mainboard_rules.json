@@ -1,0 +1,116 @@
+﻿[
+    {
+        "id":  "R_MB_001",
+        "group":  "mainboard",
+        "priority":  3,
+        "name":  "H610 for i3",
+        "conditions":  [
+                           "recommend_cpu_i3_12100"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_h610_ddr4"
+                        ],
+        "cf":  0.86,
+        "explanation":  "Core i3 LGA1700 phu hop main H610 DDR4."
+    },
+    {
+        "id":  "R_MB_002",
+        "group":  "mainboard",
+        "priority":  5,
+        "name":  "B550 for Ryzen 5",
+        "conditions":  [
+                           "recommend_cpu_ryzen5_5600"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_b550_ddr4"
+                        ],
+        "cf":  0.88,
+        "explanation":  "Ryzen 5 5600 dung socket AM4, phu hop B550 DDR4."
+    },
+    {
+        "id":  "R_MB_003",
+        "group":  "mainboard",
+        "priority":  6,
+        "name":  "B760 for Intel i5",
+        "conditions":  [
+                           "recommend_cpu_i5_13400f"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_b760_ddr4"
+                        ],
+        "cf":  0.88,
+        "explanation":  "Core i5-13400F dung LGA1700, phu hop B760 DDR4."
+    },
+    {
+        "id":  "R_MB_004",
+        "group":  "mainboard",
+        "priority":  9,
+        "name":  "B650 for Ryzen 7",
+        "conditions":  [
+                           "recommend_cpu_ryzen7_7700"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_b650_ddr5"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Ryzen 7 7700 dung AM5 va nen di cung B650 DDR5."
+    },
+    {
+        "id":  "R_MB_005",
+        "group":  "mainboard",
+        "priority":  8,
+        "name":  "Upgrade path prefers B650",
+        "conditions":  [
+                           "need_upgrade_path",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_b650_ddr5"
+                        ],
+        "cf":  0.82,
+        "explanation":  "AM5/B650 co kha nang nang cap lau dai hon."
+    },
+    {
+        "id":  "R_MB_006",
+        "group":  "mainboard",
+        "priority":  3,
+        "name":  "A520 for Ryzen 3 budget",
+        "conditions":  [
+                           "recommend_cpu_ryzen3_4100"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_a520_ddr4"
+                        ],
+        "cf":  0.82,
+        "explanation":  "Ryzen 3 4100 co the di voi A520 DDR4 de tiet kiem chi phi."
+    },
+    {
+        "id":  "R_MB_007",
+        "group":  "mainboard",
+        "priority":  8,
+        "name":  "B650 for Ryzen 5 7600",
+        "conditions":  [
+                           "recommend_cpu_ryzen5_7600"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_b650_ddr5"
+                        ],
+        "cf":  0.88,
+        "explanation":  "Ryzen 5 7600 dung socket AM5, phu hop B650 DDR5."
+    },
+    {
+        "id":  "R_MB_008",
+        "group":  "mainboard",
+        "priority":  8,
+        "name":  "B760 DDR5 for i7 modern build",
+        "conditions":  [
+                           "recommend_cpu_i7_13700f",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_mb_b760_ddr5"
+                        ],
+        "cf":  0.84,
+        "explanation":  "Core i7-13700F co the di voi B760 DDR5 cho cau hinh cao cap."
+    }
+]

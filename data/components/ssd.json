@@ -1,0 +1,76 @@
+﻿[
+    {
+        "id":  "ssd_512gb_gen3",
+        "name":  "SSD NVMe 512GB Gen3",
+        "type":  "SSD",
+        "tier":  "medium",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  0.9,
+        "suitable_for":  [
+                             "office",
+                             "coding",
+                             "study"
+                         ],
+        "notes":  "Du cho he dieu hanh, phan mem va du lieu vua phai.",
+        "interface":  "NVMe",
+        "gen":  "Gen3",
+        "capacity_gb":  512
+    },
+    {
+        "id":  "ssd_1tb_sata",
+        "name":  "SSD SATA 1TB",
+        "type":  "SSD",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  1.2,
+        "suitable_for":  [
+                             "office",
+                             "study",
+                             "storage"
+                         ],
+        "notes":  "Dung luong tot, toc do kem NVMe nhung gia mem.",
+        "interface":  "SATA",
+        "gen":  "SATA",
+        "capacity_gb":  1024
+    },
+    {
+        "id":  "ssd_1tb_gen4",
+        "name":  "SSD NVMe 1TB Gen4",
+        "type":  "SSD",
+        "tier":  "high",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  1.7,
+        "suitable_for":  [
+                             "gaming",
+                             "render",
+                             "ai",
+                             "large_projects"
+                         ],
+        "notes":  "Phu hop game, dataset, project lon va workflow do hoa.",
+        "interface":  "NVMe",
+        "gen":  "Gen4",
+        "capacity_gb":  1024
+    },
+    {
+        "id":  "ssd_2tb_gen4",
+        "name":  "SSD NVMe 2TB Gen4",
+        "type":  "SSD",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  3.4,
+        "suitable_for":  [
+                             "gaming",
+                             "render",
+                             "ai",
+                             "large_projects"
+                         ],
+        "notes":  "Phu hop thu vien game lon, project render va dataset AI.",
+        "interface":  "NVMe",
+        "gen":  "Gen4",
+        "capacity_gb":  2048
+    }
+]

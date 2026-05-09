@@ -1,0 +1,153 @@
+﻿[
+    {
+        "id":  "R_COMP_001",
+        "group":  "compatibility",
+        "priority":  6,
+        "name":  "650W requirement satisfied by 650W Gold",
+        "conditions":  [
+                           "require_psu_650w",
+                           "recommend_psu_650w_gold"
+                       ],
+        "conclusions":  [
+                            "compatible_psu_gold"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Yeu cau 650W duoc dap ung boi PSU 650W Gold."
+    },
+    {
+        "id":  "R_COMP_002",
+        "group":  "compatibility",
+        "priority":  6,
+        "name":  "750W requirement satisfied by 750W Gold",
+        "conditions":  [
+                           "require_psu_750w",
+                           "recommend_psu_750w_gold"
+                       ],
+        "conclusions":  [
+                            "compatible_psu_gold",
+                            "compatible_psu_headroom"
+                        ],
+        "cf":  0.92,
+        "explanation":  "Yeu cau 750W duoc dap ung boi PSU 750W Gold."
+    },
+    {
+        "id":  "R_COMP_003",
+        "group":  "compatibility",
+        "priority":  9,
+        "name":  "AI CUDA compatibility",
+        "conditions":  [
+                           "need_ai_pc",
+                           "recommend_gpu_rtx4070"
+                       ],
+        "conclusions":  [
+                            "compatible_ai_cuda"
+                        ],
+        "cf":  0.94,
+        "explanation":  "RTX 4070 ho tro CUDA nen phu hop AI training."
+    },
+    {
+        "id":  "R_COMP_004",
+        "group":  "compatibility",
+        "priority":  8,
+        "name":  "AI budget CUDA compatibility",
+        "conditions":  [
+                           "need_ai_pc",
+                           "recommend_gpu_rtx3060"
+                       ],
+        "conclusions":  [
+                            "compatible_ai_cuda"
+                        ],
+        "cf":  0.82,
+        "explanation":  "RTX 3060 co CUDA va VRAM 12GB, phu hop AI ngan sach han che."
+    },
+    {
+        "id":  "R_COMP_005",
+        "group":  "compatibility",
+        "priority":  10,
+        "name":  "Selected CUDA GPU satisfies AI",
+        "conditions":  [
+                           "need_ai_pc",
+                           "selected_cuda_gpu"
+                       ],
+        "conclusions":  [
+                            "compatible_ai_cuda"
+                        ],
+        "cf":  0.9,
+        "explanation":  "GPU duoc chon co CUDA nen dap ung yeu cau AI/deep learning."
+    },
+    {
+        "id":  "R_COMP_006",
+        "group":  "compatibility",
+        "priority":  10,
+        "name":  "Insufficient PSU is hard conflict",
+        "conditions":  [
+                           "insufficient_psu"
+                       ],
+        "conclusions":  [
+                            "warning_power_risk",
+                            "build_has_hard_conflict"
+                        ],
+        "cf":  0.98,
+        "explanation":  "PSU khong du cong suat la loi tuong thich nghiem trong."
+    },
+    {
+        "id":  "R_COMP_007",
+        "group":  "compatibility",
+        "priority":  10,
+        "name":  "Socket mismatch is hard conflict",
+        "conditions":  [
+                           "incompatible_socket"
+                       ],
+        "conclusions":  [
+                            "warning_socket_mismatch",
+                            "build_has_hard_conflict"
+                        ],
+        "cf":  0.98,
+        "explanation":  "CPU va mainboard khac socket nen khong the lap duoc."
+    },
+    {
+        "id":  "R_COMP_008",
+        "group":  "compatibility",
+        "priority":  10,
+        "name":  "RAM mismatch is hard conflict",
+        "conditions":  [
+                           "incompatible_ram"
+                       ],
+        "conclusions":  [
+                            "warning_ram_mismatch",
+                            "build_has_hard_conflict"
+                        ],
+        "cf":  0.98,
+        "explanation":  "RAM khong dung chuan mainboard se lam cau hinh khong chay."
+    },
+    {
+        "id":  "R_COMP_009",
+        "group":  "compatibility",
+        "priority":  8,
+        "name":  "Compatibility passed",
+        "conditions":  [
+                           "compatible_socket",
+                           "compatible_ram",
+                           "sufficient_psu"
+                       ],
+        "conclusions":  [
+                            "build_compatibility_passed"
+                        ],
+        "cf":  0.95,
+        "explanation":  "CPU, RAM, mainboard va PSU/GPU dat cac rang buoc tuong thich chinh."
+    },
+    {
+        "id":  "R_COMP_010",
+        "group":  "compatibility",
+        "priority":  7,
+        "name":  "Low VRAM warning",
+        "conditions":  [
+                           "low_vram_for_4k"
+                       ],
+        "conclusions":  [
+                            "warning_low_vram"
+                        ],
+        "cf":  0.86,
+        "explanation":  "GPU co VRAM thap se han che trai nghiem 2K/4K hoac workload do hoa nang."
+    }
+]

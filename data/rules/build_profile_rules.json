@@ -1,0 +1,165 @@
+﻿[
+    {
+        "id":  "R_NEED_001",
+        "group":  "needs",
+        "priority":  2,
+        "name":  "Office workload",
+        "conditions":  [
+                           "purpose_office"
+                       ],
+        "conclusions":  [
+                            "need_office_pc",
+                            "need_low_cpu",
+                            "need_integrated_gpu",
+                            "need_16gb_ram",
+                            "need_512gb_ssd"
+                        ],
+        "cf":  0.95,
+        "explanation":  "Hoc tap/van phong uu tien chi phi thap, on dinh va khong can GPU roi."
+    },
+    {
+        "id":  "R_NEED_002",
+        "group":  "needs",
+        "priority":  4,
+        "name":  "Coding workload",
+        "conditions":  [
+                           "purpose_coding"
+                       ],
+        "conclusions":  [
+                            "need_coding_pc",
+                            "need_mid_cpu",
+                            "need_16gb_ram",
+                            "need_fast_ssd"
+                        ],
+        "cf":  0.94,
+        "explanation":  "Lap trinh can CPU tam trung, RAM du va SSD nhanh."
+    },
+    {
+        "id":  "R_NEED_003",
+        "group":  "needs",
+        "priority":  6,
+        "name":  "Gaming Full HD workload",
+        "conditions":  [
+                           "purpose_gaming",
+                           "resolution_full_hd"
+                       ],
+        "conclusions":  [
+                            "need_gaming_fullhd",
+                            "need_mid_gpu",
+                            "need_mid_cpu",
+                            "need_16gb_ram",
+                            "need_1tb_ssd"
+                        ],
+        "cf":  0.95,
+        "explanation":  "Gaming Full HD can GPU tam trung, CPU can bang va RAM 16GB."
+    },
+    {
+        "id":  "R_NEED_004",
+        "group":  "needs",
+        "priority":  7,
+        "name":  "Gaming 2K workload",
+        "conditions":  [
+                           "purpose_gaming",
+                           "resolution_2k"
+                       ],
+        "conclusions":  [
+                            "need_gaming_2k",
+                            "need_high_gpu",
+                            "need_mid_cpu",
+                            "need_32gb_ram",
+                            "need_1tb_ssd"
+                        ],
+        "cf":  0.95,
+        "explanation":  "Gaming 2K can GPU manh va RAM lon hon de giu FPS on dinh."
+    },
+    {
+        "id":  "R_NEED_005",
+        "group":  "needs",
+        "priority":  7,
+        "name":  "Gaming 4K workload",
+        "conditions":  [
+                           "purpose_gaming",
+                           "resolution_4k"
+                       ],
+        "conclusions":  [
+                            "need_gaming_4k",
+                            "need_high_gpu",
+                            "need_high_cpu",
+                            "need_32gb_ram",
+                            "need_1tb_ssd",
+                            "require_psu_750w"
+                        ],
+        "cf":  0.95,
+        "explanation":  "Gaming 4K la workload nang, can GPU cao cap va PSU du dia."
+    },
+    {
+        "id":  "R_NEED_006",
+        "group":  "needs",
+        "priority":  8,
+        "name":  "Render workload",
+        "conditions":  [
+                           "purpose_render"
+                       ],
+        "conclusions":  [
+                            "need_render_pc",
+                            "need_high_cpu",
+                            "need_high_gpu",
+                            "need_32gb_ram",
+                            "need_1tb_ssd",
+                            "prefer_nvidia_gpu"
+                        ],
+        "cf":  0.96,
+        "explanation":  "Render can CPU nhieu nhan, GPU manh, RAM 32GB va SSD lon."
+    },
+    {
+        "id":  "R_NEED_007",
+        "group":  "needs",
+        "priority":  10,
+        "name":  "AI training workload",
+        "conditions":  [
+                           "purpose_ai"
+                       ],
+        "conclusions":  [
+                            "need_ai_pc",
+                            "need_cuda_gpu",
+                            "need_high_cpu",
+                            "need_32gb_ram",
+                            "need_1tb_ssd",
+                            "prefer_nvidia_gpu"
+                        ],
+        "cf":  0.98,
+        "explanation":  "AI/deep learning uu tien NVIDIA CUDA, VRAM, RAM lon va SSD nhanh."
+    },
+    {
+        "id":  "R_NEED_008",
+        "group":  "needs",
+        "priority":  5,
+        "name":  "Upgrade path",
+        "conditions":  [
+                           "future_upgrade_yes"
+                       ],
+        "conclusions":  [
+                            "need_upgrade_path",
+                            "prefer_modern_platform",
+                            "prefer_psu_headroom"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Can nang cap ve sau nen uu tien mainboard va PSU co du dia."
+    },
+    {
+        "id":  "R_NEED_009",
+        "group":  "needs",
+        "priority":  5,
+        "name":  "Power efficient build",
+        "conditions":  [
+                           "power_saving_yes"
+                       ],
+        "conclusions":  [
+                            "need_power_efficient",
+                            "prefer_gold_psu",
+                            "prefer_efficient_gpu"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Tiet kiem dien nen uu tien GPU hieu qua va PSU Gold."
+    }
+]

@@ -1,0 +1,48 @@
+﻿[
+    {
+        "id":  "R_WARN_001",
+        "group":  "warning",
+        "priority":  9,
+        "name":  "Low budget conflict with AI",
+        "conditions":  [
+                           "budget_low",
+                           "need_ai_pc"
+                       ],
+        "conclusions":  [
+                            "warning_budget_too_low",
+                            "budget_conflict_high_need"
+                        ],
+        "cf":  0.95,
+        "explanation":  "AI/deep learning kho phu hop ngan sach duoi 10 trieu."
+    },
+    {
+        "id":  "R_WARN_002",
+        "group":  "warning",
+        "priority":  8,
+        "name":  "Low budget conflict with render",
+        "conditions":  [
+                           "budget_low",
+                           "need_render_pc"
+                       ],
+        "conclusions":  [
+                            "warning_budget_too_low"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Render can CPU/RAM/GPU manh nen ngan sach thap se bi gioi han."
+    },
+    {
+        "id":  "R_WARN_003",
+        "group":  "warning",
+        "priority":  8,
+        "name":  "Low budget conflict with 2K/4K gaming",
+        "conditions":  [
+                           "budget_low",
+                           "need_high_gpu"
+                       ],
+        "conclusions":  [
+                            "warning_budget_too_low"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Gaming do phan giai cao can GPU manh, khong phu hop ngan sach rat thap."
+    }
+]

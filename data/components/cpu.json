@@ -1,0 +1,132 @@
+﻿[
+    {
+        "id":  "cpu_i3_12100",
+        "name":  "Intel Core i3-12100",
+        "type":  "CPU",
+        "tier":  "low",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  2.2,
+        "suitable_for":  [
+                             "office",
+                             "study",
+                             "coding_light"
+                         ],
+        "notes":  "CPU pho thong, tiet kiem chi phi cho hoc tap va van phong.",
+        "socket":  "LGA1700",
+        "tdp":  60,
+        "generation":  "12th Gen"
+    },
+    {
+        "id":  "cpu_ryzen3_4100",
+        "name":  "AMD Ryzen 3 4100",
+        "type":  "CPU",
+        "tier":  "low",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  1.7,
+        "suitable_for":  [
+                             "office",
+                             "study",
+                             "coding_light"
+                         ],
+        "notes":  "CPU gia re cho van phong, hoc tap va may tiet kiem chi phi.",
+        "socket":  "AM4",
+        "tdp":  65,
+        "generation":  "Zen 2"
+    },
+    {
+        "id":  "cpu_ryzen5_5600",
+        "name":  "AMD Ryzen 5 5600",
+        "type":  "CPU",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  2.9,
+        "suitable_for":  [
+                             "coding",
+                             "gaming_fullhd",
+                             "general"
+                         ],
+        "notes":  "CPU 6 nhan 12 luong can bang cho lap trinh va gaming Full HD.",
+        "socket":  "AM4",
+        "tdp":  65,
+        "generation":  "Zen 3"
+    },
+    {
+        "id":  "cpu_i5_13400f",
+        "name":  "Intel Core i5-13400F",
+        "type":  "CPU",
+        "tier":  "medium",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  4.2,
+        "suitable_for":  [
+                             "coding",
+                             "gaming",
+                             "render_light"
+                         ],
+        "notes":  "Nhieu nhan luong, phu hop gaming va lam viec nang vua phai.",
+        "socket":  "LGA1700",
+        "tdp":  65,
+        "generation":  "13th Gen"
+    },
+    {
+        "id":  "cpu_ryzen5_7600",
+        "name":  "AMD Ryzen 5 7600",
+        "type":  "CPU",
+        "tier":  "high",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  5.4,
+        "suitable_for":  [
+                             "coding",
+                             "gaming",
+                             "gaming_2k",
+                             "upgrade"
+                         ],
+        "notes":  "Nen tang AM5 moi, phu hop gaming va nang cap lau dai.",
+        "socket":  "AM5",
+        "tdp":  65,
+        "generation":  "Zen 4"
+    },
+    {
+        "id":  "cpu_ryzen7_7700",
+        "name":  "AMD Ryzen 7 7700",
+        "type":  "CPU",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  7.2,
+        "suitable_for":  [
+                             "render",
+                             "ai",
+                             "gaming_2k",
+                             "gaming_4k"
+                         ],
+        "notes":  "CPU manh cho render, AI, gaming do phan giai cao va da nhiem.",
+        "socket":  "AM5",
+        "tdp":  65,
+        "generation":  "Zen 4"
+    },
+    {
+        "id":  "cpu_i7_13700f",
+        "name":  "Intel Core i7-13700F",
+        "type":  "CPU",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  8.6,
+        "suitable_for":  [
+                             "render",
+                             "ai",
+                             "heavy_coding",
+                             "gaming_2k",
+                             "gaming_4k"
+                         ],
+        "notes":  "CPU manh cho render, lap trinh nang, gaming va tac vu da luong.",
+        "socket":  "LGA1700",
+        "tdp":  125,
+        "generation":  "13th Gen"
+    }
+]

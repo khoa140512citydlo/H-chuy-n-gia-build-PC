@@ -1,0 +1,303 @@
+﻿[
+    {
+        "id":  "R_GPU_001",
+        "group":  "gpu",
+        "priority":  3,
+        "name":  "Recommend integrated GPU",
+        "conditions":  [
+                           "need_integrated_gpu"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_integrated"
+                        ],
+        "cf":  0.92,
+        "explanation":  "Van phong/hoc tap khong can GPU roi."
+    },
+    {
+        "id":  "R_GPU_002",
+        "group":  "gpu",
+        "priority":  4,
+        "name":  "Coding without gaming can use integrated GPU",
+        "conditions":  [
+                           "need_coding_pc",
+                           "resolution_none"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_integrated"
+                        ],
+        "cf":  0.75,
+        "explanation":  "Lap trinh thong thuong khong yeu cau GPU roi."
+    },
+    {
+        "id":  "R_GPU_003",
+        "group":  "gpu",
+        "priority":  6,
+        "name":  "Recommend RTX 3060 for medium Full HD",
+        "conditions":  [
+                           "need_mid_gpu",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx3060"
+                        ],
+        "cf":  0.86,
+        "explanation":  "RTX 3060 phu hop Full HD va co 12GB VRAM cho do hoa/AI co ban."
+    },
+    {
+        "id":  "R_GPU_004",
+        "group":  "gpu",
+        "priority":  7,
+        "name":  "Recommend RTX 4060 for Full HD upper-mid",
+        "conditions":  [
+                           "need_gaming_fullhd",
+                           "budget_upper_mid"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4060"
+                        ],
+        "cf":  0.9,
+        "explanation":  "RTX 4060 phu hop gaming Full HD, hieu qua dien nang tot."
+    },
+    {
+        "id":  "R_GPU_005",
+        "group":  "gpu",
+        "priority":  6,
+        "name":  "Recommend RX 7600 as Full HD alternative",
+        "conditions":  [
+                           "need_gaming_fullhd",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rx7600"
+                        ],
+        "cf":  0.78,
+        "explanation":  "RX 7600 la phuong an gaming Full HD gan phu hop neu khong can CUDA."
+    },
+    {
+        "id":  "R_GPU_006",
+        "group":  "gpu",
+        "priority":  8,
+        "name":  "Recommend RTX 4070 for 2K gaming",
+        "conditions":  [
+                           "need_gaming_2k",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4070"
+                        ],
+        "cf":  0.9,
+        "explanation":  "RTX 4070 cho gaming 2K manh va on dinh."
+    },
+    {
+        "id":  "R_GPU_007",
+        "group":  "gpu",
+        "priority":  7,
+        "name":  "Recommend RX 7800 XT for 2K gaming",
+        "conditions":  [
+                           "need_gaming_2k",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rx7800xt"
+                        ],
+        "cf":  0.86,
+        "explanation":  "RX 7800 XT rat tot cho gaming 2K neu khong uu tien CUDA."
+    },
+    {
+        "id":  "R_GPU_008",
+        "group":  "gpu",
+        "priority":  8,
+        "name":  "Recommend RTX 4070 for 4K light",
+        "conditions":  [
+                           "need_gaming_4k",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4070"
+                        ],
+        "cf":  0.84,
+        "explanation":  "RTX 4070 co the dam nhan 4K nhe voi thiet lap phu hop."
+    },
+    {
+        "id":  "R_GPU_009",
+        "group":  "gpu",
+        "priority":  9,
+        "name":  "Recommend RTX 4070 for render",
+        "conditions":  [
+                           "need_render_pc",
+                           "prefer_nvidia_gpu"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4070"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Render thuong tan dung CUDA/OptiX tren NVIDIA GPU."
+    },
+    {
+        "id":  "R_GPU_010",
+        "group":  "gpu",
+        "priority":  10,
+        "name":  "Recommend RTX 4070 for AI",
+        "conditions":  [
+                           "need_ai_pc",
+                           "need_cuda_gpu"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4070"
+                        ],
+        "cf":  0.94,
+        "explanation":  "RTX 4070 co CUDA va VRAM phu hop AI/deep learning muc demo-nghien cuu."
+    },
+    {
+        "id":  "R_GPU_011",
+        "group":  "gpu",
+        "priority":  9,
+        "name":  "Recommend RTX 3060 for AI budget",
+        "conditions":  [
+                           "need_ai_pc",
+                           "budget_upper_mid"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx3060"
+                        ],
+        "cf":  0.82,
+        "explanation":  "RTX 3060 12GB la phuong an AI tiet kiem hon nho VRAM lon."
+    },
+    {
+        "id":  "R_GPU_012",
+        "group":  "gpu",
+        "priority":  6,
+        "name":  "Power efficient GPU",
+        "conditions":  [
+                           "prefer_efficient_gpu",
+                           "need_mid_gpu"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4060"
+                        ],
+        "cf":  0.84,
+        "explanation":  "RTX 4060 co hieu nang/watt tot trong nhom tam trung."
+    },
+    {
+        "id":  "R_GPU_013",
+        "group":  "gpu",
+        "priority":  9,
+        "name":  "Reject AMD GPU for AI CUDA",
+        "conditions":  [
+                           "need_ai_pc",
+                           "need_cuda_gpu"
+                       ],
+        "conclusions":  [
+                            "reject_gpu_rx7600",
+                            "reject_gpu_rx7800xt"
+                        ],
+        "cf":  0.92,
+        "explanation":  "AI training voi CUDA khong uu tien GPU AMD."
+    },
+    {
+        "id":  "R_GPU_014",
+        "group":  "gpu",
+        "priority":  5,
+        "name":  "Recommend RTX 3050 for entry CUDA",
+        "conditions":  [
+                           "need_mid_gpu",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx3050"
+                        ],
+        "cf":  0.68,
+        "explanation":  "RTX 3050 la phuong an NVIDIA gia mem khi can CUDA co ban."
+    },
+    {
+        "id":  "R_GPU_015",
+        "group":  "gpu",
+        "priority":  5,
+        "name":  "Recommend RX 6600 for value Full HD",
+        "conditions":  [
+                           "need_gaming_fullhd",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rx6600"
+                        ],
+        "cf":  0.8,
+        "explanation":  "RX 6600 co gia tot va du manh cho gaming Full HD."
+    },
+    {
+        "id":  "R_GPU_016",
+        "group":  "gpu",
+        "priority":  5,
+        "name":  "Recommend Arc A750 as Full HD alternative",
+        "conditions":  [
+                           "need_gaming_fullhd",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_arc_a750"
+                        ],
+        "cf":  0.62,
+        "explanation":  "Intel Arc A750 la phuong an thay the cho Full HD neu chap nhan rui ro driver."
+    },
+    {
+        "id":  "R_GPU_017",
+        "group":  "gpu",
+        "priority":  7,
+        "name":  "Recommend RTX 4060 Ti for upper-mid 2K light",
+        "conditions":  [
+                           "need_gaming_2k",
+                           "budget_upper_mid"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4060ti"
+                        ],
+        "cf":  0.78,
+        "explanation":  "RTX 4060 Ti phu hop 2K nhe va Full HD tan so cao trong ngan sach 15-25 trieu."
+    },
+    {
+        "id":  "R_GPU_018",
+        "group":  "gpu",
+        "priority":  10,
+        "name":  "Recommend RTX 4080 for 4K high budget",
+        "conditions":  [
+                           "need_gaming_4k",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4080"
+                        ],
+        "cf":  0.9,
+        "explanation":  "RTX 4080 Super phu hop gaming 4K va cau hinh cao cap."
+    },
+    {
+        "id":  "R_GPU_019",
+        "group":  "gpu",
+        "priority":  10,
+        "name":  "Recommend RTX 4080 for AI high budget",
+        "conditions":  [
+                           "need_ai_pc",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_gpu_rtx4080"
+                        ],
+        "cf":  0.88,
+        "explanation":  "RTX 4080 Super co CUDA va VRAM 16GB, tot cho AI local nang hon."
+    },
+    {
+        "id":  "R_GPU_020",
+        "group":  "gpu",
+        "priority":  10,
+        "name":  "Reject non-CUDA alternatives for AI",
+        "conditions":  [
+                           "need_ai_pc",
+                           "need_cuda_gpu"
+                       ],
+        "conclusions":  [
+                            "reject_gpu_rx6600",
+                            "reject_gpu_arc_a750"
+                        ],
+        "cf":  0.9,
+        "explanation":  "AI/deep learning voi CUDA khong uu tien RX 6600 hoac Arc A750."
+    }
+]

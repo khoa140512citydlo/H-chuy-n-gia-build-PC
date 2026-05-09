@@ -1,0 +1,90 @@
+﻿[
+    {
+        "id":  "R_SSD_001",
+        "group":  "ssd",
+        "priority":  3,
+        "name":  "Recommend 512GB for light usage",
+        "conditions":  [
+                           "need_512gb_ssd"
+                       ],
+        "conclusions":  [
+                            "recommend_ssd_512gb_gen3"
+                        ],
+        "cf":  0.88,
+        "explanation":  "SSD 512GB du cho van phong va hoc tap."
+    },
+    {
+        "id":  "R_SSD_002",
+        "group":  "ssd",
+        "priority":  5,
+        "name":  "Recommend 512GB for coding budget",
+        "conditions":  [
+                           "need_fast_ssd",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_ssd_512gb_gen3"
+                        ],
+        "cf":  0.78,
+        "explanation":  "SSD NVMe 512GB du cho moi truong lap trinh pho thong."
+    },
+    {
+        "id":  "R_SSD_003",
+        "group":  "ssd",
+        "priority":  7,
+        "name":  "Recommend 1TB for gaming",
+        "conditions":  [
+                           "need_1tb_ssd"
+                       ],
+        "conclusions":  [
+                            "recommend_ssd_1tb_gen4"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Game, project lon va dataset can SSD 1TB."
+    },
+    {
+        "id":  "R_SSD_004",
+        "group":  "ssd",
+        "priority":  9,
+        "name":  "Recommend 1TB Gen4 for AI/render",
+        "conditions":  [
+                           "need_1tb_ssd",
+                           "need_32gb_ram"
+                       ],
+        "conclusions":  [
+                            "recommend_ssd_1tb_gen4"
+                        ],
+        "cf":  0.9,
+        "explanation":  "AI/render can SSD dung luong lon va toc do cao."
+    },
+    {
+        "id":  "R_SSD_005",
+        "group":  "ssd",
+        "priority":  4,
+        "name":  "Recommend SATA 1TB for storage budget",
+        "conditions":  [
+                           "need_fast_ssd",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_ssd_1tb_sata"
+                        ],
+        "cf":  0.58,
+        "explanation":  "SSD SATA 1TB co dung luong tot nhung khong nhanh bang NVMe."
+    },
+    {
+        "id":  "R_SSD_006",
+        "group":  "ssd",
+        "priority":  9,
+        "name":  "Recommend 2TB Gen4 for high workload",
+        "conditions":  [
+                           "need_1tb_ssd",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_ssd_2tb_gen4"
+                        ],
+        "cf":  0.82,
+        "explanation":  "Ngan sach cao nen can nhac SSD 2TB Gen4 cho game, project va dataset lon."
+    }
+]

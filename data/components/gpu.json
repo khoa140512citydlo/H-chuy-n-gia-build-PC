@@ -1,0 +1,220 @@
+﻿[
+    {
+        "id":  "gpu_integrated",
+        "name":  "Integrated GPU",
+        "type":  "GPU",
+        "tier":  "low",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  0,
+        "suitable_for":  [
+                             "office",
+                             "study",
+                             "coding"
+                         ],
+        "notes":  "Du dung khi khong gaming, render hay AI.",
+        "required_psu":  300,
+        "vram_gb":  0,
+        "cuda_support":  false,
+        "ray_tracing":  false,
+        "power_level":  1
+    },
+    {
+        "id":  "gpu_rtx3060",
+        "name":  "NVIDIA GeForce RTX 3060 12GB",
+        "type":  "GPU",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  6.5,
+        "suitable_for":  [
+                             "gaming_fullhd",
+                             "render_light",
+                             "ai_basic"
+                         ],
+        "notes":  "VRAM 12GB va CUDA tot cho AI co ban, do hoa va gaming Full HD.",
+        "required_psu":  550,
+        "vram_gb":  12,
+        "cuda_support":  true,
+        "ray_tracing":  true,
+        "power_level":  3
+    },
+    {
+        "id":  "gpu_rtx3050",
+        "name":  "NVIDIA GeForce RTX 3050",
+        "type":  "GPU",
+        "tier":  "low",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  4.8,
+        "suitable_for":  [
+                             "gaming_fullhd",
+                             "ai_basic",
+                             "power_saving"
+                         ],
+        "notes":  "Lua chon NVIDIA gia mem, phu hop Full HD nhe va can CUDA co ban.",
+        "required_psu":  450,
+        "vram_gb":  8,
+        "cuda_support":  true,
+        "ray_tracing":  true,
+        "power_level":  2
+    },
+    {
+        "id":  "gpu_rtx4060",
+        "name":  "NVIDIA GeForce RTX 4060",
+        "type":  "GPU",
+        "tier":  "medium",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  7.8,
+        "suitable_for":  [
+                             "gaming_fullhd",
+                             "gaming_2k_light",
+                             "power_saving",
+                             "ai_basic"
+                         ],
+        "notes":  "Hieu nang Full HD tot, tiet kiem dien, co CUDA va ray tracing.",
+        "required_psu":  550,
+        "vram_gb":  8,
+        "cuda_support":  true,
+        "ray_tracing":  true,
+        "power_level":  2
+    },
+    {
+        "id":  "gpu_rx7600",
+        "name":  "AMD Radeon RX 7600",
+        "type":  "GPU",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  6.0,
+        "suitable_for":  [
+                             "gaming_fullhd"
+                         ],
+        "notes":  "Lua chon gaming Full HD tot nhung khong toi uu cho CUDA/deep learning.",
+        "required_psu":  550,
+        "vram_gb":  8,
+        "cuda_support":  false,
+        "ray_tracing":  true,
+        "power_level":  2
+    },
+    {
+        "id":  "gpu_rx6600",
+        "name":  "AMD Radeon RX 6600",
+        "type":  "GPU",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  4.9,
+        "suitable_for":  [
+                             "gaming_fullhd",
+                             "power_saving"
+                         ],
+        "notes":  "GPU Full HD gia tot, tieu thu dien thap nhung khong co CUDA.",
+        "required_psu":  450,
+        "vram_gb":  8,
+        "cuda_support":  false,
+        "ray_tracing":  false,
+        "power_level":  2
+    },
+    {
+        "id":  "gpu_arc_a750",
+        "name":  "Intel Arc A750 8GB",
+        "type":  "GPU",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  5.5,
+        "suitable_for":  [
+                             "gaming_fullhd",
+                             "render_light"
+                         ],
+        "notes":  "GPU tam trung cho Full HD, can luu y driver va khong phai lua chon AI CUDA.",
+        "required_psu":  550,
+        "vram_gb":  8,
+        "cuda_support":  false,
+        "ray_tracing":  true,
+        "power_level":  3
+    },
+    {
+        "id":  "gpu_rtx4060ti",
+        "name":  "NVIDIA GeForce RTX 4060 Ti",
+        "type":  "GPU",
+        "tier":  "high",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  10.5,
+        "suitable_for":  [
+                             "gaming_fullhd",
+                             "gaming_2k_light",
+                             "render_light",
+                             "ai_basic"
+                         ],
+        "notes":  "Manh hon RTX 4060, phu hop Full HD cao tan so va 2K nhe.",
+        "required_psu":  550,
+        "vram_gb":  8,
+        "cuda_support":  true,
+        "ray_tracing":  true,
+        "power_level":  2
+    },
+    {
+        "id":  "gpu_rx7800xt",
+        "name":  "AMD Radeon RX 7800 XT",
+        "type":  "GPU",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  13.5,
+        "suitable_for":  [
+                             "gaming_2k",
+                             "gaming_4k_light"
+                         ],
+        "notes":  "Rat manh cho gaming 2K/4K nhe, nhung khong phai lua chon uu tien cho AI CUDA.",
+        "required_psu":  750,
+        "vram_gb":  16,
+        "cuda_support":  false,
+        "ray_tracing":  true,
+        "power_level":  4
+    },
+    {
+        "id":  "gpu_rtx4070",
+        "name":  "NVIDIA GeForce RTX 4070",
+        "type":  "GPU",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  14.5,
+        "suitable_for":  [
+                             "gaming_2k",
+                             "gaming_4k_light",
+                             "render",
+                             "ai"
+                         ],
+        "notes":  "GPU cao cap co CUDA, phu hop gaming 2K, render va AI.",
+        "required_psu":  650,
+        "vram_gb":  12,
+        "cuda_support":  true,
+        "ray_tracing":  true,
+        "power_level":  3
+    },
+    {
+        "id":  "gpu_rtx4080",
+        "name":  "NVIDIA GeForce RTX 4080 Super",
+        "type":  "GPU",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  27.0,
+        "suitable_for":  [
+                             "gaming_4k",
+                             "render",
+                             "ai"
+                         ],
+        "notes":  "GPU cao cap cho 4K, render nang va AI can CUDA/VRAM.",
+        "required_psu":  750,
+        "vram_gb":  16,
+        "cuda_support":  true,
+        "ray_tracing":  true,
+        "power_level":  4
+    }
+]

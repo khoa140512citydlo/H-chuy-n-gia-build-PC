@@ -1,0 +1,34 @@
+﻿[
+    {
+        "id":  "R_GPU_013",
+        "group":  "gpu",
+        "priority":  9,
+        "name":  "Reject AMD GPU for AI CUDA",
+        "conditions":  [
+                           "need_ai_pc",
+                           "need_cuda_gpu"
+                       ],
+        "conclusions":  [
+                            "reject_gpu_rx7600",
+                            "reject_gpu_rx7800xt"
+                        ],
+        "cf":  0.92,
+        "explanation":  "AI training voi CUDA khong uu tien GPU AMD."
+    },
+    {
+        "id":  "R_GPU_020",
+        "group":  "gpu",
+        "priority":  10,
+        "name":  "Reject non-CUDA alternatives for AI",
+        "conditions":  [
+                           "need_ai_pc",
+                           "need_cuda_gpu"
+                       ],
+        "conclusions":  [
+                            "reject_gpu_rx6600",
+                            "reject_gpu_arc_a750"
+                        ],
+        "cf":  0.9,
+        "explanation":  "AI/deep learning voi CUDA khong uu tien RX 6600 hoac Arc A750."
+    }
+]

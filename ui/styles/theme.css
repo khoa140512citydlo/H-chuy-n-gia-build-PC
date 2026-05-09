@@ -1,0 +1,25 @@
+/* PC GAMER cyber theme.
+   The main app still injects critical CSS inline for NiceGUI reliability;
+   this file documents and centralizes the visual language for future UI modules. */
+
+:root {
+    --pcg-bg: #070B16;
+    --pcg-panel: rgba(15, 23, 42, 0.78);
+    --pcg-cyan: #06B6D4;
+    --pcg-purple: #8B5CF6;
+    --pcg-pink: #EC4899;
+    --pcg-red: #EF4444;
+    --pcg-text: #F8FAFC;
+}
+
+.pcg-font-heading {
+    font-family: Orbitron, Rajdhani, Inter, sans-serif;
+}
+
+.pcg-font-label {
+    font-family: Rajdhani, Inter, sans-serif;
+}
+
+.pcg-font-body {
+    font-family: Inter, sans-serif;
+}

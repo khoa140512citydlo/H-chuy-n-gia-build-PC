@@ -1,0 +1,87 @@
+﻿[
+    {
+        "id":  "psu_450w_bronze",
+        "name":  "PSU 450W 80+ Bronze",
+        "type":  "PSU",
+        "tier":  "low",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  0.8,
+        "suitable_for":  [
+                             "office",
+                             "integrated_gpu"
+                         ],
+        "notes":  "Chi nen dung cho cau hinh khong co GPU roi.",
+        "watt":  450,
+        "efficiency":  "Bronze"
+    },
+    {
+        "id":  "psu_550w_bronze",
+        "name":  "PSU 550W 80+ Bronze",
+        "type":  "PSU",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  1.1,
+        "suitable_for":  [
+                             "mid_gpu",
+                             "gaming_fullhd"
+                         ],
+        "notes":  "Du cho GPU tam trung nhu RTX 3060/4060.",
+        "watt":  550,
+        "efficiency":  "Bronze"
+    },
+    {
+        "id":  "psu_650w_gold",
+        "name":  "PSU 650W 80+ Gold",
+        "type":  "PSU",
+        "tier":  "high",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  1.7,
+        "suitable_for":  [
+                             "high_gpu",
+                             "render",
+                             "ai",
+                             "power_saving"
+                         ],
+        "notes":  "Phu hop GPU manh vua phai va he thong can on dinh.",
+        "watt":  650,
+        "efficiency":  "Gold"
+    },
+    {
+        "id":  "psu_750w_gold",
+        "name":  "PSU 750W 80+ Gold",
+        "type":  "PSU",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  2.2,
+        "suitable_for":  [
+                             "high_gpu",
+                             "upgrade",
+                             "gaming_4k"
+                         ],
+        "notes":  "Du dia nang cap cho GPU cao cap va he thong tai nang.",
+        "watt":  750,
+        "efficiency":  "Gold"
+    },
+    {
+        "id":  "psu_850w_gold",
+        "name":  "PSU 850W 80+ Gold",
+        "type":  "PSU",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  2.8,
+        "suitable_for":  [
+                             "high_gpu",
+                             "upgrade",
+                             "gaming_4k",
+                             "ai"
+                         ],
+        "notes":  "Du dia cho GPU cao cap, nang cap ve sau va he thong tai nang.",
+        "watt":  850,
+        "efficiency":  "Gold"
+    }
+]

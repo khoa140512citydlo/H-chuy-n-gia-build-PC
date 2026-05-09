@@ -1,0 +1,168 @@
+﻿[
+    {
+        "id":  "R_CPU_001",
+        "group":  "cpu",
+        "priority":  3,
+        "name":  "Recommend i3 for office",
+        "conditions":  [
+                           "need_low_cpu",
+                           "budget_low"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_i3_12100"
+                        ],
+        "cf":  0.9,
+        "explanation":  "Core i3-12100 du tot cho van phong va hoc tap voi ngan sach thap."
+    },
+    {
+        "id":  "R_CPU_002",
+        "group":  "cpu",
+        "priority":  4,
+        "name":  "Recommend Ryzen 5 for coding",
+        "conditions":  [
+                           "need_coding_pc",
+                           "budget_medium"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_ryzen5_5600"
+                        ],
+        "cf":  0.88,
+        "explanation":  "Ryzen 5 5600 can bang gia va hieu nang cho lap trinh."
+    },
+    {
+        "id":  "R_CPU_003",
+        "group":  "cpu",
+        "priority":  6,
+        "name":  "Recommend Ryzen 5 for Full HD gaming",
+        "conditions":  [
+                           "need_gaming_fullhd"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_ryzen5_5600"
+                        ],
+        "cf":  0.86,
+        "explanation":  "Ryzen 5 5600 du can bang voi GPU tam trung cho Full HD."
+    },
+    {
+        "id":  "R_CPU_004",
+        "group":  "cpu",
+        "priority":  6,
+        "name":  "Recommend i5 for upper mid budget",
+        "conditions":  [
+                           "need_mid_cpu",
+                           "budget_upper_mid"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_i5_13400f"
+                        ],
+        "cf":  0.87,
+        "explanation":  "Core i5-13400F phu hop ngan sach 15-25 trieu va workload tam trung."
+    },
+    {
+        "id":  "R_CPU_005",
+        "group":  "cpu",
+        "priority":  9,
+        "name":  "Recommend Ryzen 7 for render",
+        "conditions":  [
+                           "need_render_pc",
+                           "need_high_cpu"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_ryzen7_7700"
+                        ],
+        "cf":  0.92,
+        "explanation":  "Ryzen 7 7700 nhieu nhan luong, phu hop render va do hoa."
+    },
+    {
+        "id":  "R_CPU_006",
+        "group":  "cpu",
+        "priority":  10,
+        "name":  "Recommend Ryzen 7 for AI",
+        "conditions":  [
+                           "need_ai_pc",
+                           "need_high_cpu"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_ryzen7_7700"
+                        ],
+        "cf":  0.9,
+        "explanation":  "AI can CPU manh de ho tro xu ly du lieu va pipeline training."
+    },
+    {
+        "id":  "R_CPU_007",
+        "group":  "cpu",
+        "priority":  8,
+        "name":  "Modern platform prefers Ryzen 7",
+        "conditions":  [
+                           "need_upgrade_path",
+                           "prefer_modern_platform",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_ryzen7_7700"
+                        ],
+        "cf":  0.82,
+        "explanation":  "Nen tang AM5 cua Ryzen 7 co kha nang nang cap tot."
+    },
+    {
+        "id":  "R_CPU_008",
+        "group":  "cpu",
+        "priority":  3,
+        "name":  "Recommend Ryzen 3 for office AMD budget",
+        "conditions":  [
+                           "need_low_cpu",
+                           "budget_low"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_ryzen3_4100"
+                        ],
+        "cf":  0.82,
+        "explanation":  "Ryzen 3 4100 la lua chon AMD gia re cho hoc tap va van phong."
+    },
+    {
+        "id":  "R_CPU_009",
+        "group":  "cpu",
+        "priority":  7,
+        "name":  "Recommend Ryzen 5 7600 for modern gaming",
+        "conditions":  [
+                           "need_mid_cpu",
+                           "prefer_modern_platform",
+                           "budget_upper_mid"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_ryzen5_7600"
+                        ],
+        "cf":  0.86,
+        "explanation":  "Ryzen 5 7600 dung nen tang AM5, phu hop gaming va nang cap lau dai."
+    },
+    {
+        "id":  "R_CPU_010",
+        "group":  "cpu",
+        "priority":  10,
+        "name":  "Recommend i7 for heavy render",
+        "conditions":  [
+                           "need_render_pc",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_i7_13700f"
+                        ],
+        "cf":  0.88,
+        "explanation":  "Core i7-13700F co nhieu nhan luong cho render va tac vu nang."
+    },
+    {
+        "id":  "R_CPU_011",
+        "group":  "cpu",
+        "priority":  9,
+        "name":  "Recommend i7 for high budget AI workstation",
+        "conditions":  [
+                           "need_ai_pc",
+                           "budget_high"
+                       ],
+        "conclusions":  [
+                            "recommend_cpu_i7_13700f"
+                        ],
+        "cf":  0.84,
+        "explanation":  "AI workstation ngan sach cao co the dung Core i7 de xu ly pipeline va da nhiem."
+    }
+]

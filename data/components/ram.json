@@ -1,0 +1,89 @@
+﻿[
+    {
+        "id":  "ram_8gb_ddr4",
+        "name":  "RAM 8GB DDR4",
+        "type":  "RAM",
+        "tier":  "low",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  0.55,
+        "suitable_for":  [
+                             "office",
+                             "study"
+                         ],
+        "notes":  "Chi nen dung cho may van phong rat co ban.",
+        "ram_type":  "DDR4",
+        "capacity_gb":  8
+    },
+    {
+        "id":  "ram_16gb_ddr4",
+        "name":  "RAM 16GB DDR4",
+        "type":  "RAM",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  1.1,
+        "suitable_for":  [
+                             "office",
+                             "coding",
+                             "gaming_fullhd"
+                         ],
+        "notes":  "Dung luong pho thong cho van phong, lap trinh va gaming Full HD.",
+        "ram_type":  "DDR4",
+        "capacity_gb":  16
+    },
+    {
+        "id":  "ram_32gb_ddr4",
+        "name":  "RAM 32GB DDR4",
+        "type":  "RAM",
+        "tier":  "high",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  1.8,
+        "suitable_for":  [
+                             "render",
+                             "ai",
+                             "heavy_coding",
+                             "gaming_2k"
+                         ],
+        "notes":  "Phu hop render, may ao, project lon va AI co ban.",
+        "ram_type":  "DDR4",
+        "capacity_gb":  32
+    },
+    {
+        "id":  "ram_32gb_ddr5",
+        "name":  "RAM 32GB DDR5",
+        "type":  "RAM",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  2.6,
+        "suitable_for":  [
+                             "render",
+                             "ai",
+                             "gaming_4k",
+                             "upgrade"
+                         ],
+        "notes":  "DDR5 phu hop nen tang moi va nang cap lau dai.",
+        "ram_type":  "DDR5",
+        "capacity_gb":  32
+    },
+    {
+        "id":  "ram_64gb_ddr5",
+        "name":  "RAM 64GB DDR5",
+        "type":  "RAM",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  5.2,
+        "suitable_for":  [
+                             "render",
+                             "ai",
+                             "heavy_coding",
+                             "upgrade"
+                         ],
+        "notes":  "Dung cho may tram, AI local, render nang va nhieu may ao.",
+        "ram_type":  "DDR5",
+        "capacity_gb":  64
+    }
+]

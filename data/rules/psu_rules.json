@@ -1,0 +1,163 @@
+﻿[
+    {
+        "id":  "R_PSU_001",
+        "group":  "psu",
+        "priority":  3,
+        "name":  "Recommend 450W for integrated GPU",
+        "conditions":  [
+                           "recommend_gpu_integrated"
+                       ],
+        "conclusions":  [
+                            "recommend_psu_450w_bronze"
+                        ],
+        "cf":  0.82,
+        "explanation":  "Cau hinh khong GPU roi khong can PSU cong suat cao."
+    },
+    {
+        "id":  "R_PSU_002",
+        "group":  "psu",
+        "priority":  5,
+        "name":  "RTX 3060 requires 550W",
+        "conditions":  [
+                           "recommend_gpu_rtx3060"
+                       ],
+        "conclusions":  [
+                            "require_psu_550w",
+                            "recommend_psu_550w_bronze"
+                        ],
+        "cf":  0.88,
+        "explanation":  "RTX 3060 nen dung PSU 550W chat luong tot."
+    },
+    {
+        "id":  "R_PSU_003",
+        "group":  "psu",
+        "priority":  6,
+        "name":  "RTX 4060 requires 550W",
+        "conditions":  [
+                           "recommend_gpu_rtx4060"
+                       ],
+        "conclusions":  [
+                            "require_psu_550w",
+                            "recommend_psu_550w_bronze"
+                        ],
+        "cf":  0.86,
+        "explanation":  "RTX 4060 tiet kiem dien va phu hop PSU 550W."
+    },
+    {
+        "id":  "R_PSU_004",
+        "group":  "psu",
+        "priority":  8,
+        "name":  "RTX 4070 requires 650W Gold",
+        "conditions":  [
+                           "recommend_gpu_rtx4070"
+                       ],
+        "conclusions":  [
+                            "require_psu_650w",
+                            "recommend_psu_650w_gold"
+                        ],
+        "cf":  0.92,
+        "explanation":  "RTX 4070 nen di cung PSU 650W Gold de on dinh."
+    },
+    {
+        "id":  "R_PSU_005",
+        "group":  "psu",
+        "priority":  8,
+        "name":  "RX 7800 XT requires 750W",
+        "conditions":  [
+                           "recommend_gpu_rx7800xt"
+                       ],
+        "conclusions":  [
+                            "require_psu_750w",
+                            "recommend_psu_750w_gold"
+                        ],
+        "cf":  0.9,
+        "explanation":  "RX 7800 XT can PSU 750W de co du dia tai."
+    },
+    {
+        "id":  "R_PSU_006",
+        "group":  "psu",
+        "priority":  7,
+        "name":  "Upgrade path prefers PSU headroom",
+        "conditions":  [
+                           "prefer_psu_headroom",
+                           "need_high_gpu"
+                       ],
+        "conclusions":  [
+                            "recommend_psu_750w_gold"
+                        ],
+        "cf":  0.78,
+        "explanation":  "Cau hinh co du dia nang cap nen chon PSU 750W."
+    },
+    {
+        "id":  "R_PSU_007",
+        "group":  "psu",
+        "priority":  6,
+        "name":  "Gold PSU for power saving",
+        "conditions":  [
+                           "prefer_gold_psu"
+                       ],
+        "conclusions":  [
+                            "recommend_psu_650w_gold"
+                        ],
+        "cf":  0.76,
+        "explanation":  "PSU Gold hieu qua hon, phu hop nhu cau tiet kiem dien."
+    },
+    {
+        "id":  "R_PSU_008",
+        "group":  "psu",
+        "priority":  5,
+        "name":  "RTX 3050/RX 6600 can use 450W",
+        "conditions":  [
+                           "recommend_gpu_rtx3050"
+                       ],
+        "conclusions":  [
+                            "recommend_psu_450w_bronze"
+                        ],
+        "cf":  0.65,
+        "explanation":  "GPU tiet kiem dien nhu RTX 3050 co the dung PSU 450W chat luong tot."
+    },
+    {
+        "id":  "R_PSU_009",
+        "group":  "psu",
+        "priority":  5,
+        "name":  "RX 6600 can use 450W",
+        "conditions":  [
+                           "recommend_gpu_rx6600"
+                       ],
+        "conclusions":  [
+                            "recommend_psu_450w_bronze"
+                        ],
+        "cf":  0.62,
+        "explanation":  "RX 6600 tieu thu dien thap nen PSU 450W co the dap ung."
+    },
+    {
+        "id":  "R_PSU_010",
+        "group":  "psu",
+        "priority":  8,
+        "name":  "RTX 4060 Ti requires 550W",
+        "conditions":  [
+                           "recommend_gpu_rtx4060ti"
+                       ],
+        "conclusions":  [
+                            "require_psu_550w",
+                            "recommend_psu_650w_gold"
+                        ],
+        "cf":  0.82,
+        "explanation":  "RTX 4060 Ti nen di voi PSU 550W tro len, 650W Gold on dinh hon."
+    },
+    {
+        "id":  "R_PSU_011",
+        "group":  "psu",
+        "priority":  10,
+        "name":  "RTX 4080 requires 850W headroom",
+        "conditions":  [
+                           "recommend_gpu_rtx4080"
+                       ],
+        "conclusions":  [
+                            "require_psu_750w",
+                            "recommend_psu_850w_gold"
+                        ],
+        "cf":  0.9,
+        "explanation":  "RTX 4080 Super nen di voi PSU 850W Gold de co du dia tai."
+    }
+]

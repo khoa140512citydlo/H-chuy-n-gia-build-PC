@@ -1,0 +1,114 @@
+﻿[
+    {
+        "id":  "mb_a520_ddr4",
+        "name":  "Mainboard AMD A520 DDR4",
+        "type":  "Mainboard",
+        "tier":  "low",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  1.4,
+        "suitable_for":  [
+                             "office",
+                             "budget_amd"
+                         ],
+        "notes":  "Mainboard AM4 gia re cho Ryzen 3/Ryzen 5 co ban.",
+        "socket":  "AM4",
+        "ram_type":  "DDR4",
+        "max_ram":  64,
+        "pcie_gen":  "Gen3"
+    },
+    {
+        "id":  "mb_h610_ddr4",
+        "name":  "Mainboard Intel H610 DDR4",
+        "type":  "Mainboard",
+        "tier":  "low",
+        "price_range":  "duoi_10",
+        "price_level":  1,
+        "price_million_vnd":  1.6,
+        "suitable_for":  [
+                             "office",
+                             "budget_intel"
+                         ],
+        "notes":  "Mainboard tiet kiem cho Intel LGA1700 va RAM DDR4.",
+        "socket":  "LGA1700",
+        "ram_type":  "DDR4",
+        "max_ram":  64,
+        "pcie_gen":  "Gen4"
+    },
+    {
+        "id":  "mb_b550_ddr4",
+        "name":  "Mainboard AMD B550 DDR4",
+        "type":  "Mainboard",
+        "tier":  "medium",
+        "price_range":  "10_15",
+        "price_level":  2,
+        "price_million_vnd":  2.4,
+        "suitable_for":  [
+                             "ryzen5",
+                             "upgrade",
+                             "gaming_fullhd"
+                         ],
+        "notes":  "Lua chon tot cho Ryzen 5 5600 va DDR4.",
+        "socket":  "AM4",
+        "ram_type":  "DDR4",
+        "max_ram":  128,
+        "pcie_gen":  "Gen4"
+    },
+    {
+        "id":  "mb_b760_ddr4",
+        "name":  "Mainboard Intel B760 DDR4",
+        "type":  "Mainboard",
+        "tier":  "medium",
+        "price_range":  "15_25",
+        "price_level":  3,
+        "price_million_vnd":  3.2,
+        "suitable_for":  [
+                             "intel_i5",
+                             "gaming",
+                             "coding"
+                         ],
+        "notes":  "Phu hop Intel Core i5 LGA1700, RAM DDR4 va nang cap vua phai.",
+        "socket":  "LGA1700",
+        "ram_type":  "DDR4",
+        "max_ram":  128,
+        "pcie_gen":  "Gen4"
+    },
+    {
+        "id":  "mb_b760_ddr5",
+        "name":  "Mainboard Intel B760 DDR5",
+        "type":  "Mainboard",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  4.1,
+        "suitable_for":  [
+                             "intel_i5",
+                             "high_end",
+                             "upgrade"
+                         ],
+        "notes":  "Nen tang Intel LGA1700 voi DDR5 cho cau hinh nang cap.",
+        "socket":  "LGA1700",
+        "ram_type":  "DDR5",
+        "max_ram":  192,
+        "pcie_gen":  "Gen5"
+    },
+    {
+        "id":  "mb_b650_ddr5",
+        "name":  "Mainboard AMD B650 DDR5",
+        "type":  "Mainboard",
+        "tier":  "high",
+        "price_range":  "tren_25",
+        "price_level":  4,
+        "price_million_vnd":  4.6,
+        "suitable_for":  [
+                             "ryzen7",
+                             "upgrade",
+                             "high_end"
+                         ],
+        "notes":  "Nen tang AM5/DDR5 cho Ryzen 7 va nang cap lau dai.",
+        "socket":  "AM5",
+        "ram_type":  "DDR5",
+        "max_ram":  192,
+        "pcie_gen":  "Gen5"
+    }
+]

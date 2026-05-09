@@ -1,0 +1,12 @@
+"""Compatibility fact names used by the expert system."""
+
+COMPATIBLE_SOCKET = "compatible_socket"
+INCOMPATIBLE_SOCKET = "incompatible_socket"
+COMPATIBLE_RAM = "compatible_ram"
+INCOMPATIBLE_RAM = "incompatible_ram"
+SUFFICIENT_PSU = "sufficient_psu"
+INSUFFICIENT_PSU = "insufficient_psu"
+ENOUGH_VRAM = "enough_vram"
+LOW_VRAM_FOR_4K = "low_vram_for_4k"
+SELECTED_CUDA_GPU = "selected_cuda_gpu"
+NO_CUDA_SUPPORT = "no_cuda_support"
